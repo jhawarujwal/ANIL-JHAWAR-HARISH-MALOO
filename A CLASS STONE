@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A CLASS STONE – Granite & Marble</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #e9e9e9;
+        }
+
+        /* MOBILE APP LOOK */
+        .app-container {
+            max-width: 480px;
+            margin: auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* HEADER */
+        header {
+            background: #1a4d8f;
+            padding: 22px;
+            color: white;
+            text-align: center;
+            font-size: 29px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #8a5a3a;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            padding: 12px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            background: #6b4328;
+            border-radius: 5px;
+        }
+
+        /* HERO BANNER */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1586985283306-9c36b0f222a5') no-repeat center center/cover;
+            height: 40vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+            text-shadow: 2px 2px 5px black;
+        }
+
+        .hero h1 {
+            font-size: 35px;
+        }
+
+        /* SECTION */
+        .section {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #1a4d8f;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        /* SERVICES */
+        .service-box {
+            background: white;
+            padding: 18px;
+            margin: 10px auto;
+            width: 90%;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-box h3 {
+            color: #8a5a3a;
+            margin-bottom: 8px;
+        }
+
+        /* IMAGE GALLERY */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .gallery img {
+            width: 45%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #1a4d8f;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+
+        /* FOOTER */
+        footer {
+            background: black;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 14px;
+        }
+
+        /* WHATSAPP BUTTON */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 18px;
+            right: 18px;
+            background: #25D366;
+            color: white;
+            padding: 15px 18px;
+            font-size: 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header>A CLASS STONE</header>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#products">Products</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="hero">
+            <div>
+                <h1>Granite & Marble Collection</h1>
+                <p>Premium Quality • Best Prices • Jaipur Delivery</p>
+            </div>
+        </div>
+
+        <div id="products" class="section">
+            <h2>Our Products</h2>
+
+            <div class="service-box">
+                <h3>Granite</h3>
+                <p>High-quality granite slabs for flooring, kitchen, stairs & interiors.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Marble</h3>
+                <p>Imported & Indian marble collection with premium finish.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Countertops</h3>
+                <p>Custom-cut granite & marble countertops for home & commercial use.</p>
+            </div>
+        </div>
+
+        <div id="gallery" class="section">
+            <h2>Image Gallery</h2>
+
+            <div class="gallery">
+                <img src="https://images.unsplash.com/photo-1595796133810-1bcaeec4a18e">
+                <img src="https://images.unsplash.com/photo-1615873968403-89e96a77e6f3">
+                <img src="https://images.unsplash.com/photo-1581090700227-1e37b7f497d8">
+                <img src="https://images.unsplash.com/photo-1618221342610-2b9c6483a6d2">
+            </div>
+        </div>
+
+        <div id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <p><b>Email:</b> jhawarujwal@gmail.com</p>
+            <p><b>Phone:</b> 7073335339</p>
+            <p><b>Address:</b> Opp. SNM Hospital, Maa Hinglaj Nagar II,
+                Lalarpura Road, Gandhi Path (West),
+                Jaipur – 302021
+            </p>
+        </div>
+
+        <footer>
+            © 2025 A CLASS STONE — All Rights Reserved.
+        </footer>
+
+    </div>
+
+    <!-- WhatsApp Button -->
+    <a class="whatsapp-btn" href="https://wa.me/917073335339" target="_blank">💬</a>
+
+</body>
+
+</html>
